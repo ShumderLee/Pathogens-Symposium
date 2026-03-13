@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Form - Pathogens Symposium IWC2026</title>
+    <style>
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; line-height: 1.6; color: #333; max-width: 800px; margin: 0 auto; padding: 20px; background-color: #f4f7f6; }
+        .container { background: #fff; padding: 30px; border-radius: 8px; box-shadow: 0 2px 10px rgba(0,0,0,0.1); }
+        h1 { color: #2c3e50; border-bottom: 2px solid #3498db; padding-bottom: 10px; font-size: 24px; text-align: center; margin-top: 0; }
+        .welcome-section { background-color: #e8f4f8; padding: 20px; border-radius: 5px; margin-bottom: 25px; font-size: 14px; }
+        .welcome-section p { margin: 10px 0; }
+        .form-group { margin-bottom: 18px; }
+        label { display: block; font-weight: bold; margin-bottom: 5px; color: #34495e; }
+        input[type="text"], input[type="email"], select { width: 100%; padding: 10px; border: 1px solid #ddd; border-radius: 4px; box-sizing: border-box; font-size: 14px; }
+        input:focus { border-color: #3498db; outline: none; background-color: #fffef0; }
+        .section-title { margin-top: 30px; padding-top: 10px; border-top: 1px solid #eee; color: #2980b9; }
+        .note { font-size: 12px; color: #7f8c8d; margin-top: 5px; line-height: 1.4; }
+        .gdpr { font-size: 12px; color: #95a5a6; background: #fdfdfd; padding: 15px; border: 1px solid #eee; margin-top: 20px; }
+        button { background-color: #3498db; color: white; padding: 12px 25px; border: none; border-radius: 4px; cursor: pointer; font-size: 16px; width: 100%; margin-top: 20px; transition: background 0.3s; }
+        button:hover { background-color: #2980b9; }
+        button:disabled { background-color: #bdc3c7; cursor: not-allowed; }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>Registration form Pathogens Symposium:</h1>
+    
+    <div class="welcome-section">
+        <p>Thank you for your interest in the Pathogens EWG workshop!</p>
+        <p>Registration for this meeting is free.</p>
+        <p>Agenda TBA, further information can be found here: <a href="https://www.wheatinitiative.org/new-events/pathogens-ewg-symposium-4th-iwc-bologna-italy" target="_blank">https://www.wheatinitiative.org/new-events/pathogens-ewg-symposium-4th-iwc-bologna-italy</a></p>
+        <p>The meeting will start on May 24, 2026, from 09:00 to 17:00hrs. Lunch will be held from 12:30 to 13:30hrs.</p>
+        <p>At location in Bologna, Italy.</p>
+        <p>To attend pre-registration is mandatory. Please proceed with this form to do so.</p>
+        <p style="color: #e74c3c; font-weight: bold;">--- Deadline for pre-registration is 16th of APRIL----</p>
+        <p>Confirmation emails will go out after you have registered, this may take up to one week.</p>
+        <p>Stay tuned for our email from wheat.initiative(a)julius-kuehn.de.</p>
+        <p>We look forward for your active participation!</p>
+    </div>
+
+    <form id="registrationForm" action="https://script.google.com/macros/s/AKfycbwNaUW93HXEhLpkj9WfRjSbf1pBHs1D6-oA-yXca0IWqdb4luDh87WTbm7RdJ0Avyo/exec" method="POST">
+        
+        <div class="form-group">
+            <label>Email *</label>
+            <input type="email" name="email" placeholder="Required" required>
+        </div>
+
+        <div class="form-group">
+            <label>First Name *</label>
+            <input type="text" name="firstName" placeholder="Required" required>
+        </div>
+
+        <div class="form-group">
+            <label>Last Name (Family Name) *</label>
+            <input type="text" name="lastName" placeholder="Required" required>
+        </div>
+
+        <div class="form-group">
+            <label>Organisation/Company/University/Institution *</label>
+            <input type="text" name="organisation" placeholder="Required" required>
+        </div>
+
+        <div class="form-group">
+            <label>Position (within your Organisation/Company) *</label>
+            <input type="text" name="position" placeholder="Required" required>
+        </div>
+
+        <div class="form-group">
+            <label>City *</label>
+            <input type="text" name="city" placeholder="Required" required>
+        </div>
+
+        <div class="form-group">
+            <label>Country *</label>
+            <input type="text" name="country" placeholder="Required" required>
+        </div>
+
+        <h3 class="section-title">Speaker & IWC Details</h3>
+
+        <div class="form-group">
+            <label>Would you like to be a speaker at the Wheat Pathogens Symposium? *</label>
+            <p class="note">If yes, please send a presentation title and brief research abstract to Kar-Chun.Tan@curtin.edu.au. Note: The meeting will be in person only.</p>
+            <select name="speaker" required>
+                <option value="" disabled selected>Please select...</option>
+                <option value="Yes">Yes</option>
+                <option value="No">No</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label>Are you already registered for IWC2026? *</label>
+            <select name="registered_iwc" required>
+                <option value="" disabled selected>Please select...</option>
+                <option value="Yes">Yes</option>
+                <option value="No">No</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label>Are you planning to register for IWC2026? *</label>
+            <select name="planning_iwc" required>
+                <option value="" disabled selected>Please select...</option>
+                <option value="Yes">Yes</option>
+                <option value="No">No</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label>Wheat Initiative Affiliation *</label>
+            <p class="note">Are you a member of any of our Wheat Initiative Expert Working Groups or Associated Programmes?</p>
+            <input type="text" name="wheat_initiative_affiliation" placeholder="If yes, which Group(s). If no, type 'No'." required>
+        </div>
+
+        <div class="gdpr">
+            <h3>GENERAL DATA PROTECTION REGULATION INFORMATION</h3>
+            <p>Name and contact details of the persons responsible for the processing of data: This data protection information shall apply to data processing by the Wheat Initiative, Königin-Luise-Straße 19, 14195 Berlin, email: wheat.initiative(at)julius-kuehn.de</p>
+            <p>Read full Data Protection Regulation under <a href="https://www.wheatinitiative.org/data-protection" target="_blank">https://www.wheatinitiative.org/data-protection</a></p>
+            <p><strong>PHOTOS/FILMS AT THE EVENT:</strong> For documentation and communication reasons the Wheat Initiative Secretariat and event organisers are taking pictures/films and/or record the session...</p>
+            
+            <label style="display: flex; align-items: flex-start; gap: 10px; cursor: pointer; margin-top: 15px;">
+                <input type="checkbox" name="gdpr_consent" value="Yes" required>
+                <span>I understood all conditions of the “GENERAL DATA PROTECTION REGULATION” above and hereby authorise the Wheat Initiative Secretariat to use and process my data.</span>
+            </label>
+        </div>
+
+        <button type="submit" id="submitBtn">Submit Registration</button>
+    </form>
+</div>
+
+<script>
+    const form = document.getElementById('registrationForm');
+    const btn = document.getElementById('submitBtn');
+
+    form.onsubmit = function() {
+        btn.disabled = true;
+        btn.innerText = "Submitting... Please wait";
+        return true; 
+    };
+</script>
+
+</body>
+</html>
